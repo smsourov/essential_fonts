@@ -2,18 +2,25 @@ Personal use
 The use of this installer is for personal use only.
 
 List of fonts
-1. Bokrorekha (Regular, Bold)
-1. Bornomala (Regular, Bold)
-1. CascadiaCodeNF (Regular, Bold, Italic, BoldItalic, SemiLight, SemiLightItalic SemiBold, SemiBoldItalic)
-1. July (Regular, Bold, Italic, BoldItalic)
-1. Latin Modern Math (Regular)
-1. Mako (Regular)
-1. Material Symbols Rounded (Variable)
-1. Noto Color Emoji (Regular)
-1. Noto Emoji (Regular, Bold)
-1. Noto Sans (Regular, Bold, Italic, BoldItalic)
-1. Noto Sans Bengali (Regular, Bold)
-1. Noto Serif (Regular, Bold, Italic, BoldItalic)
-1. Noto Serif Bengali (Regular, Bold)
-1. Nunito Sans (Variable)
-1. OpenSymbol (Regular)
+1. Bokrorekha
+2. Bornomala
+3. Cascadia Code NF
+4. Intel One Mono
+5. Katagami Mono
+6. Katagami Round
+7. Katagami Sans
+8. Katagami Serif
+9. Katagami Text
+10. Latin Modern Math
+11. Mako
+12. Material Symbols Rounded
+13. Noto Color Emoji
+14. Noto Sans
+15. Noto Sans Bengali
+16. Noto Serif
+17. Noto Serif Bengali
+18. Nunito
+19. Nunito Sans
+20. OpenMono Nerd
+21. OpenSymbol
+22. Purno
