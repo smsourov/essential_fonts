@@ -1,17 +1,16 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<DOCUMENT Type="Advanced Installer" CreateVersion="22.2" version="23.3" Modules="simple" RootPath="." Language="en" Id="{E43B4AEF-C6D9-4B30-A60B-59F0C9049C1C}">
+<DOCUMENT Type="Advanced Installer" CreateVersion="22.2" version="23.6" Modules="simple" RootPath="." Language="en" Id="{E43B4AEF-C6D9-4B30-A60B-59F0C9049C1C}">
   <COMPONENT cid="caphyon.advinst.msicomp.MsiPropsComponent">
     <ROW Property="AI_BITMAP_DISPLAY_MODE" Value="0"/>
     <ROW Property="AI_PREDEF_LCONDS_PROPS" Value="AI_DETECTED_ADMIN_USER"/>
     <ROW Property="ALLUSERS" Value="1" MultiBuildValue="DefaultBuild:2"/>
     <ROW Property="ARPCOMMENTS" Value="This installer database contains the logic and data required to install [|ProductName]." ValueLocId="*"/>
-    <ROW Property="ARPCONTACT" Value="smsourov.bd@outlook.com"/>
     <ROW Property="ARPPRODUCTICON" Value="icons.exe" Type="8"/>
     <ROW Property="Manufacturer" Value="com.github.SMSourov"/>
     <ROW Property="ProductCode" Value="1033:{4988245F-D2DC-41BE-BAF5-809690198AD4} " Type="16"/>
     <ROW Property="ProductLanguage" Value="1033"/>
     <ROW Property="ProductName" Value="Essential Fonts"/>
-    <ROW Property="ProductVersion" Value="0.4.0" Options="32"/>
+    <ROW Property="ProductVersion" Value="0.5.0" Options="32"/>
     <ROW Property="SecureCustomProperties" Value="OLDPRODUCTS;AI_NEWERPRODUCTFOUND"/>
     <ROW Property="UpgradeCode" Value="{B0E168E4-8E6F-47DA-BCBE-C41608938623}"/>
     <ROW Property="WindowsType9X" MultiBuildValue="DefaultBuild:Windows 9x/ME" ValueLocId="-"/>
@@ -36,7 +35,7 @@
   <COMPONENT cid="caphyon.advinst.msicomp.MsiCompsComponent">
     <ROW Component="AI_INSTALLPERUSER" ComponentId="{0983CE04-FB9F-452A-9009-9D0FCA352758}" Directory_="APPDIR" Attributes="260" KeyPath="AI_INSTALLPERUSER" Options="1"/>
     <ROW Component="APPDIR" ComponentId="{05A65F8F-8675-490A-B43F-648252A5D9E0}" Directory_="APPDIR" Attributes="0"/>
-    <ROW Component="BornomalaBold.ttf" ComponentId="{8C614C1D-0EBA-4E74-AA02-28DC904B41B6}" Directory_="APPDIR" Attributes="0" Type="0"/>
+    <ROW Component="BornomalaBold.ttf" ComponentId="{53872811-6C94-48B9-91B7-91815D2410C4}" Directory_="APPDIR" Attributes="0" Type="0"/>
     <ROW Component="ProductInformation" ComponentId="{ABC39936-8971-46C1-82E7-537187963DC3}" Directory_="APPDIR" Attributes="260" KeyPath="Version"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiFeatsComponent">
@@ -48,36 +47,85 @@
     <ROW File="BornomalaRegular.ttf" Component_="BornomalaBold.ttf" FileName="BORNOM~2.TTF|Bornomala-Regular.ttf" Attributes="0" SourcePath="fonts\Bornomala-Regular.ttf" SelfReg="false"/>
     <ROW File="CascadiaCodeNFBold.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~1.TTF|CascadiaCodeNF-Bold.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-Bold.ttf" SelfReg="false"/>
     <ROW File="CascadiaCodeNFBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~2.TTF|CascadiaCodeNF-BoldItalic.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-BoldItalic.ttf" SelfReg="false"/>
-    <ROW File="CascadiaCodeNFItalic.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~3.TTF|CascadiaCodeNF-Italic.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-Italic.ttf" SelfReg="false"/>
-    <ROW File="CascadiaCodeNFRegular.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~4.TTF|CascadiaCodeNF-Regular.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-Regular.ttf" SelfReg="false"/>
-    <ROW File="CascadiaCodeNFSemiBold.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~5.TTF|CascadiaCodeNF-SemiBold.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-SemiBold.ttf" SelfReg="false"/>
-    <ROW File="CascadiaCodeNFSemiBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~6.TTF|CascadiaCodeNF-SemiBoldItalic.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-SemiBoldItalic.ttf" SelfReg="false"/>
-    <ROW File="CascadiaCodeNFSemiLight.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~7.TTF|CascadiaCodeNF-SemiLight.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-SemiLight.ttf" SelfReg="false"/>
-    <ROW File="CascadiaCodeNFSemiLightItalic.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~8.TTF|CascadiaCodeNF-SemiLightItalic.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-SemiLightItalic.ttf" SelfReg="false"/>
-    <ROW File="JulyBold.ttf" Component_="BornomalaBold.ttf" FileName="JULY-B~1.TTF|July-Bold.ttf" Attributes="0" SourcePath="fonts\July-Bold.ttf" SelfReg="false"/>
-    <ROW File="JulyBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="JULY-B~2.TTF|July-Bold-Italic.ttf" Attributes="0" SourcePath="fonts\July-Bold-Italic.ttf" SelfReg="false"/>
-    <ROW File="JulyItalic.ttf" Component_="BornomalaBold.ttf" FileName="JULY-I~1.TTF|July-Italic.ttf" Attributes="0" SourcePath="fonts\July-Italic.ttf" SelfReg="false"/>
-    <ROW File="JulyRegular.ttf" Component_="BornomalaBold.ttf" FileName="JULY-R~1.TTF|July-Regular.ttf" Attributes="0" SourcePath="fonts\July-Regular.ttf" SelfReg="false"/>
+    <ROW File="CascadiaCodeNFExtraLight.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~3.TTF|CascadiaCodeNF-ExtraLight.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-ExtraLight.ttf" SelfReg="false"/>
+    <ROW File="CascadiaCodeNFExtraLightItalic.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~4.TTF|CascadiaCodeNF-ExtraLightItalic.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-ExtraLightItalic.ttf" SelfReg="false"/>
+    <ROW File="CascadiaCodeNFItalic.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~5.TTF|CascadiaCodeNF-Italic.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-Italic.ttf" SelfReg="false"/>
+    <ROW File="CascadiaCodeNFLight.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~6.TTF|CascadiaCodeNF-Light.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-Light.ttf" SelfReg="false"/>
+    <ROW File="CascadiaCodeNFLightItalic.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~7.TTF|CascadiaCodeNF-LightItalic.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-LightItalic.ttf" SelfReg="false"/>
+    <ROW File="CascadiaCodeNFRegular.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~8.TTF|CascadiaCodeNF-Regular.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-Regular.ttf" SelfReg="false"/>
+    <ROW File="CascadiaCodeNFSemiBold.ttf" Component_="BornomalaBold.ttf" FileName="CASCAD~9.TTF|CascadiaCodeNF-SemiBold.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-SemiBold.ttf" SelfReg="false"/>
+    <ROW File="CascadiaCodeNFSemiBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="CASCA~10.TTF|CascadiaCodeNF-SemiBoldItalic.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-SemiBoldItalic.ttf" SelfReg="false"/>
+    <ROW File="CascadiaCodeNFSemiLight.ttf" Component_="BornomalaBold.ttf" FileName="CASCA~11.TTF|CascadiaCodeNF-SemiLight.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-SemiLight.ttf" SelfReg="false"/>
+    <ROW File="CascadiaCodeNFSemiLightItalic.ttf" Component_="BornomalaBold.ttf" FileName="CASCA~12.TTF|CascadiaCodeNF-SemiLightItalic.ttf" Attributes="0" SourcePath="fonts\CascadiaCodeNF-SemiLightItalic.ttf" SelfReg="false"/>
+    <ROW File="IntelOneMonoBold.otf" Component_="BornomalaBold.ttf" FileName="INTELO~1.OTF|IntelOneMono-Bold.otf" Attributes="0" SourcePath="fonts\IntelOneMono-Bold.otf" SelfReg="false"/>
+    <ROW File="IntelOneMonoBoldItalic.otf" Component_="BornomalaBold.ttf" FileName="INTELO~2.OTF|IntelOneMono-BoldItalic.otf" Attributes="0" SourcePath="fonts\IntelOneMono-BoldItalic.otf" SelfReg="false"/>
+    <ROW File="IntelOneMonoItalic.otf" Component_="BornomalaBold.ttf" FileName="INTELO~3.OTF|IntelOneMono-Italic.otf" Attributes="0" SourcePath="fonts\IntelOneMono-Italic.otf" SelfReg="false"/>
+    <ROW File="IntelOneMonoLight.otf" Component_="BornomalaBold.ttf" FileName="INTELO~4.OTF|IntelOneMono-Light.otf" Attributes="0" SourcePath="fonts\IntelOneMono-Light.otf" SelfReg="false"/>
+    <ROW File="IntelOneMonoLightItalic.otf" Component_="BornomalaBold.ttf" FileName="INTELO~5.OTF|IntelOneMono-LightItalic.otf" Attributes="0" SourcePath="fonts\IntelOneMono-LightItalic.otf" SelfReg="false"/>
+    <ROW File="IntelOneMonoMedium.otf" Component_="BornomalaBold.ttf" FileName="INTELO~6.OTF|IntelOneMono-Medium.otf" Attributes="0" SourcePath="fonts\IntelOneMono-Medium.otf" SelfReg="false"/>
+    <ROW File="IntelOneMonoMediumItalic.otf" Component_="BornomalaBold.ttf" FileName="INTELO~7.OTF|IntelOneMono-MediumItalic.otf" Attributes="0" SourcePath="fonts\IntelOneMono-MediumItalic.otf" SelfReg="false"/>
+    <ROW File="IntelOneMonoRegular.otf" Component_="BornomalaBold.ttf" FileName="INTELO~8.OTF|IntelOneMono-Regular.otf" Attributes="0" SourcePath="fonts\IntelOneMono-Regular.otf" SelfReg="false"/>
+    <ROW File="KatagamiMonowght.ttf" Component_="BornomalaBold.ttf" FileName="KATAGA~1.TTF|KatagamiMono[wght].ttf" Attributes="0" SourcePath="fonts\KatagamiMono[wght].ttf" SelfReg="false"/>
+    <ROW File="KatagamiMonoItalicwght.ttf" Component_="BornomalaBold.ttf" FileName="KATAGA~2.TTF|KatagamiMono-Italic[wght].ttf" Attributes="0" SourcePath="fonts\KatagamiMono-Italic[wght].ttf" SelfReg="false"/>
+    <ROW File="KatagamiRoundwght.ttf" Component_="BornomalaBold.ttf" FileName="KATAGA~3.TTF|KatagamiRound[wght].ttf" Attributes="0" SourcePath="fonts\KatagamiRound[wght].ttf" SelfReg="false"/>
+    <ROW File="KatagamiRoundItalicwght.ttf" Component_="BornomalaBold.ttf" FileName="KATAGA~4.TTF|KatagamiRound-Italic[wght].ttf" Attributes="0" SourcePath="fonts\KatagamiRound-Italic[wght].ttf" SelfReg="false"/>
+    <ROW File="KatagamiSanswght.ttf" Component_="BornomalaBold.ttf" FileName="KATAGA~5.TTF|KatagamiSans[wght].ttf" Attributes="0" SourcePath="fonts\KatagamiSans[wght].ttf" SelfReg="false"/>
+    <ROW File="KatagamiSansItalicwght.ttf" Component_="BornomalaBold.ttf" FileName="KATAGA~6.TTF|KatagamiSans-Italic[wght].ttf" Attributes="0" SourcePath="fonts\KatagamiSans-Italic[wght].ttf" SelfReg="false"/>
+    <ROW File="KatagamiSerifwght.ttf" Component_="BornomalaBold.ttf" FileName="KATAGA~7.TTF|KatagamiSerif[wght].ttf" Attributes="0" SourcePath="fonts\KatagamiSerif[wght].ttf" SelfReg="false"/>
+    <ROW File="KatagamiSerifItalicwght.ttf" Component_="BornomalaBold.ttf" FileName="KATAGA~8.TTF|KatagamiSerif-Italic[wght].ttf" Attributes="0" SourcePath="fonts\KatagamiSerif-Italic[wght].ttf" SelfReg="false"/>
+    <ROW File="KatagamiTextwght.ttf" Component_="BornomalaBold.ttf" FileName="KATAGA~9.TTF|KatagamiText[wght].ttf" Attributes="0" SourcePath="fonts\KatagamiText[wght].ttf" SelfReg="false"/>
+    <ROW File="KatagamiTextItalicwght.ttf" Component_="BornomalaBold.ttf" FileName="KATAG~10.TTF|KatagamiText-Italic[wght].ttf" Attributes="0" SourcePath="fonts\KatagamiText-Italic[wght].ttf" SelfReg="false"/>
     <ROW File="latinmodernmath.otf" Component_="BornomalaBold.ttf" FileName="LATINM~1.OTF|latinmodern-math.otf" Attributes="0" SourcePath="fonts\latinmodern-math.otf" SelfReg="false"/>
     <ROW File="MakoRegular.ttf" Component_="BornomalaBold.ttf" FileName="MAKO-R~1.TTF|Mako-Regular.ttf" Attributes="0" SourcePath="fonts\Mako-Regular.ttf" SelfReg="false"/>
     <ROW File="MaterialSymbolsRoundedFILLGRADopszwght.ttf" Component_="BornomalaBold.ttf" FileName="MATERI~1.TTF|MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf" Attributes="0" SourcePath="fonts\MaterialSymbolsRounded[FILL,GRAD,opsz,wght].ttf" SelfReg="false"/>
     <ROW File="NotoColorEmojiRegular.ttf" Component_="BornomalaBold.ttf" FileName="NOTOCO~1.TTF|NotoColorEmoji-Regular.ttf" Attributes="0" SourcePath="fonts\NotoColorEmoji-Regular.ttf" SelfReg="false"/>
-    <ROW File="NotoEmojiBold.ttf" Component_="BornomalaBold.ttf" FileName="NOTOEM~1.TTF|NotoEmoji-Bold.ttf" Attributes="0" SourcePath="fonts\NotoEmoji-Bold.ttf" SelfReg="false"/>
-    <ROW File="NotoEmojiRegular.ttf" Component_="BornomalaBold.ttf" FileName="NOTOEM~2.TTF|NotoEmoji-Regular.ttf" Attributes="0" SourcePath="fonts\NotoEmoji-Regular.ttf" SelfReg="false"/>
     <ROW File="NotoSansBengaliBold.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~1.TTF|NotoSansBengali-Bold.ttf" Attributes="0" SourcePath="fonts\NotoSansBengali-Bold.ttf" SelfReg="false"/>
     <ROW File="NotoSansBengaliRegular.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~2.TTF|NotoSansBengali-Regular.ttf" Attributes="0" SourcePath="fonts\NotoSansBengali-Regular.ttf" SelfReg="false"/>
-    <ROW File="NotoSansBold.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~3.TTF|NotoSans-Bold.ttf" Attributes="0" SourcePath="fonts\NotoSans-Bold.ttf" SelfReg="false"/>
-    <ROW File="NotoSansBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~4.TTF|NotoSans-BoldItalic.ttf" Attributes="0" SourcePath="fonts\NotoSans-BoldItalic.ttf" SelfReg="false"/>
-    <ROW File="NotoSansItalic.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~5.TTF|NotoSans-Italic.ttf" Attributes="0" SourcePath="fonts\NotoSans-Italic.ttf" SelfReg="false"/>
-    <ROW File="NotoSansRegular.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~6.TTF|NotoSans-Regular.ttf" Attributes="0" SourcePath="fonts\NotoSans-Regular.ttf" SelfReg="false"/>
+    <ROW File="NotoSansBengaliVariableFont_wdthwght.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~3.TTF|NotoSansBengali-VariableFont_wdth,wght.ttf" Attributes="0" SourcePath="fonts\NotoSansBengali-VariableFont_wdth,wght.ttf" SelfReg="false"/>
+    <ROW File="NotoSansBold.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~4.TTF|NotoSans-Bold.ttf" Attributes="0" SourcePath="fonts\NotoSans-Bold.ttf" SelfReg="false"/>
+    <ROW File="NotoSansBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~5.TTF|NotoSans-BoldItalic.ttf" Attributes="0" SourcePath="fonts\NotoSans-BoldItalic.ttf" SelfReg="false"/>
+    <ROW File="NotoSansItalic.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~6.TTF|NotoSans-Italic.ttf" Attributes="0" SourcePath="fonts\NotoSans-Italic.ttf" SelfReg="false"/>
+    <ROW File="NotoSansItalicVariableFont_wdthwght.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~7.TTF|NotoSans-Italic-VariableFont_wdth,wght.ttf" Attributes="0" SourcePath="fonts\NotoSans-Italic-VariableFont_wdth,wght.ttf" SelfReg="false"/>
+    <ROW File="NotoSansRegular.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~8.TTF|NotoSans-Regular.ttf" Attributes="0" SourcePath="fonts\NotoSans-Regular.ttf" SelfReg="false"/>
+    <ROW File="NotoSansVariableFont_wdthwght.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSA~9.TTF|NotoSans-VariableFont_wdth,wght.ttf" Attributes="0" SourcePath="fonts\NotoSans-VariableFont_wdth,wght.ttf" SelfReg="false"/>
     <ROW File="NotoSerifBengaliBold.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~1.TTF|NotoSerifBengali-Bold.ttf" Attributes="0" SourcePath="fonts\NotoSerifBengali-Bold.ttf" SelfReg="false"/>
     <ROW File="NotoSerifBengaliRegular.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~2.TTF|NotoSerifBengali-Regular.ttf" Attributes="0" SourcePath="fonts\NotoSerifBengali-Regular.ttf" SelfReg="false"/>
-    <ROW File="NotoSerifBold.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~3.TTF|NotoSerif-Bold.ttf" Attributes="0" SourcePath="fonts\NotoSerif-Bold.ttf" SelfReg="false"/>
-    <ROW File="NotoSerifBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~4.TTF|NotoSerif-BoldItalic.ttf" Attributes="0" SourcePath="fonts\NotoSerif-BoldItalic.ttf" SelfReg="false"/>
-    <ROW File="NotoSerifItalic.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~5.TTF|NotoSerif-Italic.ttf" Attributes="0" SourcePath="fonts\NotoSerif-Italic.ttf" SelfReg="false"/>
-    <ROW File="NotoSerifRegular.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~6.TTF|NotoSerif-Regular.ttf" Attributes="0" SourcePath="fonts\NotoSerif-Regular.ttf" SelfReg="false"/>
-    <ROW File="NunitoSansVariableFont_YTLCopszwdthwght.ttf" Component_="BornomalaBold.ttf" FileName="NUNITO~1.TTF|NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf" Attributes="0" SourcePath="fonts\NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf" SelfReg="false"/>
-    <ROW File="OpenSymbol.ttf" Component_="BornomalaBold.ttf" FileName="OPENSY~1.TTF|OpenSymbol.ttf" Attributes="0" SourcePath="fonts\OpenSymbol.ttf" SelfReg="false"/>
+    <ROW File="NotoSerifBengaliVariableFont_wdthwght.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~3.TTF|NotoSerifBengali-VariableFont_wdth,wght.ttf" Attributes="0" SourcePath="fonts\NotoSerifBengali-VariableFont_wdth,wght.ttf" SelfReg="false"/>
+    <ROW File="NotoSerifBold.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~4.TTF|NotoSerif-Bold.ttf" Attributes="0" SourcePath="fonts\NotoSerif-Bold.ttf" SelfReg="false"/>
+    <ROW File="NotoSerifBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~5.TTF|NotoSerif-BoldItalic.ttf" Attributes="0" SourcePath="fonts\NotoSerif-BoldItalic.ttf" SelfReg="false"/>
+    <ROW File="NotoSerifItalic.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~6.TTF|NotoSerif-Italic.ttf" Attributes="0" SourcePath="fonts\NotoSerif-Italic.ttf" SelfReg="false"/>
+    <ROW File="NotoSerifItalicVariableFont_wdthwght.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~7.TTF|NotoSerif-Italic-VariableFont_wdth,wght.ttf" Attributes="0" SourcePath="fonts\NotoSerif-Italic-VariableFont_wdth,wght.ttf" SelfReg="false"/>
+    <ROW File="NotoSerifRegular.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~8.TTF|NotoSerif-Regular.ttf" Attributes="0" SourcePath="fonts\NotoSerif-Regular.ttf" SelfReg="false"/>
+    <ROW File="NotoSerifVariableFont_wdthwght.ttf" Component_="BornomalaBold.ttf" FileName="NOTOSE~9.TTF|NotoSerif-VariableFont_wdth,wght.ttf" Attributes="0" SourcePath="fonts\NotoSerif-VariableFont_wdth,wght.ttf" SelfReg="false"/>
+    <ROW File="NunitoBlack.ttf" Component_="BornomalaBold.ttf" FileName="NUNITO~1.TTF|Nunito-Black.ttf" Attributes="0" SourcePath="fonts\Nunito-Black.ttf" SelfReg="false"/>
+    <ROW File="NunitoBlackItalic.ttf" Component_="BornomalaBold.ttf" FileName="NUNITO~2.TTF|Nunito-BlackItalic.ttf" Attributes="0" SourcePath="fonts\Nunito-BlackItalic.ttf" SelfReg="false"/>
+    <ROW File="NunitoBold.ttf" Component_="BornomalaBold.ttf" FileName="NUNITO~3.TTF|Nunito-Bold.ttf" Attributes="0" SourcePath="fonts\Nunito-Bold.ttf" SelfReg="false"/>
+    <ROW File="NunitoBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="NUNITO~4.TTF|Nunito-BoldItalic.ttf" Attributes="0" SourcePath="fonts\Nunito-BoldItalic.ttf" SelfReg="false"/>
+    <ROW File="NunitoExtraBold.ttf" Component_="BornomalaBold.ttf" FileName="NUNITO~5.TTF|Nunito-ExtraBold.ttf" Attributes="0" SourcePath="fonts\Nunito-ExtraBold.ttf" SelfReg="false"/>
+    <ROW File="NunitoExtraBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="NUNITO~6.TTF|Nunito-ExtraBoldItalic.ttf" Attributes="0" SourcePath="fonts\Nunito-ExtraBoldItalic.ttf" SelfReg="false"/>
+    <ROW File="NunitoExtraLight.ttf" Component_="BornomalaBold.ttf" FileName="NUNITO~7.TTF|Nunito-ExtraLight.ttf" Attributes="0" SourcePath="fonts\Nunito-ExtraLight.ttf" SelfReg="false"/>
+    <ROW File="NunitoExtraLightItalic.ttf" Component_="BornomalaBold.ttf" FileName="NUNITO~8.TTF|Nunito-ExtraLightItalic.ttf" Attributes="0" SourcePath="fonts\Nunito-ExtraLightItalic.ttf" SelfReg="false"/>
+    <ROW File="NunitoItalic.ttf" Component_="BornomalaBold.ttf" FileName="NUNITO~9.TTF|Nunito-Italic.ttf" Attributes="0" SourcePath="fonts\Nunito-Italic.ttf" SelfReg="false"/>
+    <ROW File="NunitoItalicVariableFont_wght.ttf" Component_="BornomalaBold.ttf" FileName="NUNIT~10.TTF|Nunito-Italic-VariableFont_wght.ttf" Attributes="0" SourcePath="fonts\Nunito-Italic-VariableFont_wght.ttf" SelfReg="false"/>
+    <ROW File="NunitoLight.ttf" Component_="BornomalaBold.ttf" FileName="NUNIT~11.TTF|Nunito-Light.ttf" Attributes="0" SourcePath="fonts\Nunito-Light.ttf" SelfReg="false"/>
+    <ROW File="NunitoLightItalic.ttf" Component_="BornomalaBold.ttf" FileName="NUNIT~12.TTF|Nunito-LightItalic.ttf" Attributes="0" SourcePath="fonts\Nunito-LightItalic.ttf" SelfReg="false"/>
+    <ROW File="NunitoMedium.ttf" Component_="BornomalaBold.ttf" FileName="NUNIT~13.TTF|Nunito-Medium.ttf" Attributes="0" SourcePath="fonts\Nunito-Medium.ttf" SelfReg="false"/>
+    <ROW File="NunitoMediumItalic.ttf" Component_="BornomalaBold.ttf" FileName="NUNIT~14.TTF|Nunito-MediumItalic.ttf" Attributes="0" SourcePath="fonts\Nunito-MediumItalic.ttf" SelfReg="false"/>
+    <ROW File="NunitoRegular.ttf" Component_="BornomalaBold.ttf" FileName="NUNIT~15.TTF|Nunito-Regular.ttf" Attributes="0" SourcePath="fonts\Nunito-Regular.ttf" SelfReg="false"/>
+    <ROW File="NunitoSansItalicVariableFont_YTLCopszwdthwght.ttf" Component_="BornomalaBold.ttf" FileName="NUNIT~16.TTF|NunitoSans-Italic-VariableFont_YTLC,opsz,wdth,wght.ttf" Attributes="0" SourcePath="fonts\NunitoSans-Italic-VariableFont_YTLC,opsz,wdth,wght.ttf" SelfReg="false"/>
+    <ROW File="NunitoSansVariableFont_YTLCopszwdthwght.ttf" Component_="BornomalaBold.ttf" FileName="NUNIT~17.TTF|NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf" Attributes="0" SourcePath="fonts\NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf" SelfReg="false"/>
+    <ROW File="NunitoSemiBold.ttf" Component_="BornomalaBold.ttf" FileName="NUNIT~18.TTF|Nunito-SemiBold.ttf" Attributes="0" SourcePath="fonts\Nunito-SemiBold.ttf" SelfReg="false"/>
+    <ROW File="NunitoSemiBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="NUNIT~19.TTF|Nunito-SemiBoldItalic.ttf" Attributes="0" SourcePath="fonts\Nunito-SemiBoldItalic.ttf" SelfReg="false"/>
+    <ROW File="NunitoVariableFont_wght.ttf" Component_="BornomalaBold.ttf" FileName="NUNIT~20.TTF|Nunito-VariableFont_wght.ttf" Attributes="0" SourcePath="fonts\Nunito-VariableFont_wght.ttf" SelfReg="false"/>
+    <ROW File="OpenMonoNerdBold.ttf" Component_="BornomalaBold.ttf" FileName="OPENMO~1.TTF|OpenMonoNerd-Bold.ttf" Attributes="0" SourcePath="fonts\OpenMonoNerd-Bold.ttf" SelfReg="false"/>
+    <ROW File="OpenMonoNerdBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="OPENMO~2.TTF|OpenMonoNerd-BoldItalic.ttf" Attributes="0" SourcePath="fonts\OpenMonoNerd-BoldItalic.ttf" SelfReg="false"/>
+    <ROW File="OpenMonoNerdItalic.ttf" Component_="BornomalaBold.ttf" FileName="OPENMO~3.TTF|OpenMonoNerd-Italic.ttf" Attributes="0" SourcePath="fonts\OpenMonoNerd-Italic.ttf" SelfReg="false"/>
+    <ROW File="OpenMonoNerdRegular.ttf" Component_="BornomalaBold.ttf" FileName="OPENMO~4.TTF|OpenMonoNerd-Regular.ttf" Attributes="0" SourcePath="fonts\OpenMonoNerd-Regular.ttf" SelfReg="false"/>
+    <ROW File="opensymbol.ttf" Component_="BornomalaBold.ttf" FileName="OPENSY~1.TTF|opensymbol.ttf" Attributes="0" SourcePath="fonts\opensymbol.ttf" SelfReg="false"/>
+    <ROW File="PurnoBold.ttf" Component_="BornomalaBold.ttf" FileName="PURNOB~1.TTF|Purno Bold.ttf" Attributes="0" SourcePath="fonts\Purno Bold.ttf" SelfReg="false"/>
+    <ROW File="PurnoBoldItalic.ttf" Component_="BornomalaBold.ttf" FileName="PURNOB~2.TTF|Purno Bold-Italic.ttf" Attributes="0" SourcePath="fonts\Purno Bold-Italic.ttf" SelfReg="false"/>
+    <ROW File="PurnoItalic.ttf" Component_="BornomalaBold.ttf" FileName="PURNOI~1.TTF|Purno Italic.ttf" Attributes="0" SourcePath="fonts\Purno Italic.ttf" SelfReg="false"/>
+    <ROW File="PurnoRegular.ttf" Component_="BornomalaBold.ttf" FileName="PURNOR~1.TTF|Purno Regular.ttf" Attributes="0" SourcePath="fonts\Purno Regular.ttf" SelfReg="false"/>
     <ROW File="BokrorekhaBold.ttf" Component_="BornomalaBold.ttf" FileName="BOKROR~1.TTF|Bokrorekha-Bold.ttf" Attributes="0" SourcePath="fonts\Bokrorekha-Bold.ttf" SelfReg="false"/>
     <ROW File="BokrorekhaRegular.ttf" Component_="BornomalaBold.ttf" FileName="BOKROR~2.TTF|Bokrorekha-Regular.ttf" Attributes="0" SourcePath="fonts\Bokrorekha-Regular.ttf" SelfReg="false"/>
   </COMPONENT>
@@ -180,42 +228,91 @@
     <ROW Feature_="MainFeature" Component_="BornomalaBold.ttf"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiFontsComponent">
+    <ROW File_="BokrorekhaBold.ttf"/>
+    <ROW File_="BokrorekhaRegular.ttf"/>
     <ROW File_="BornomalaBold.ttf"/>
     <ROW File_="BornomalaRegular.ttf"/>
     <ROW File_="CascadiaCodeNFBold.ttf"/>
     <ROW File_="CascadiaCodeNFBoldItalic.ttf"/>
+    <ROW File_="CascadiaCodeNFExtraLight.ttf"/>
+    <ROW File_="CascadiaCodeNFExtraLightItalic.ttf"/>
     <ROW File_="CascadiaCodeNFItalic.ttf"/>
+    <ROW File_="CascadiaCodeNFLight.ttf"/>
+    <ROW File_="CascadiaCodeNFLightItalic.ttf"/>
     <ROW File_="CascadiaCodeNFRegular.ttf"/>
     <ROW File_="CascadiaCodeNFSemiBold.ttf"/>
     <ROW File_="CascadiaCodeNFSemiBoldItalic.ttf"/>
     <ROW File_="CascadiaCodeNFSemiLight.ttf"/>
     <ROW File_="CascadiaCodeNFSemiLightItalic.ttf"/>
-    <ROW File_="JulyBold.ttf"/>
-    <ROW File_="JulyBoldItalic.ttf"/>
-    <ROW File_="JulyItalic.ttf"/>
-    <ROW File_="JulyRegular.ttf"/>
+    <ROW File_="IntelOneMonoBold.otf"/>
+    <ROW File_="IntelOneMonoBoldItalic.otf"/>
+    <ROW File_="IntelOneMonoItalic.otf"/>
+    <ROW File_="IntelOneMonoLight.otf"/>
+    <ROW File_="IntelOneMonoLightItalic.otf"/>
+    <ROW File_="IntelOneMonoMedium.otf"/>
+    <ROW File_="IntelOneMonoMediumItalic.otf"/>
+    <ROW File_="IntelOneMonoRegular.otf"/>
+    <ROW File_="KatagamiMonowght.ttf"/>
+    <ROW File_="KatagamiMonoItalicwght.ttf"/>
+    <ROW File_="KatagamiRoundwght.ttf"/>
+    <ROW File_="KatagamiRoundItalicwght.ttf"/>
+    <ROW File_="KatagamiSanswght.ttf"/>
+    <ROW File_="KatagamiSansItalicwght.ttf"/>
+    <ROW File_="KatagamiSerifwght.ttf"/>
+    <ROW File_="KatagamiSerifItalicwght.ttf"/>
+    <ROW File_="KatagamiTextwght.ttf"/>
+    <ROW File_="KatagamiTextItalicwght.ttf"/>
     <ROW File_="latinmodernmath.otf"/>
     <ROW File_="MakoRegular.ttf"/>
     <ROW File_="MaterialSymbolsRoundedFILLGRADopszwght.ttf"/>
     <ROW File_="NotoColorEmojiRegular.ttf"/>
-    <ROW File_="NotoEmojiBold.ttf"/>
-    <ROW File_="NotoEmojiRegular.ttf"/>
     <ROW File_="NotoSansBengaliBold.ttf"/>
     <ROW File_="NotoSansBengaliRegular.ttf"/>
+    <ROW File_="NotoSansBengaliVariableFont_wdthwght.ttf"/>
     <ROW File_="NotoSansBold.ttf"/>
     <ROW File_="NotoSansBoldItalic.ttf"/>
     <ROW File_="NotoSansItalic.ttf"/>
+    <ROW File_="NotoSansItalicVariableFont_wdthwght.ttf"/>
     <ROW File_="NotoSansRegular.ttf"/>
+    <ROW File_="NotoSansVariableFont_wdthwght.ttf"/>
     <ROW File_="NotoSerifBengaliBold.ttf"/>
     <ROW File_="NotoSerifBengaliRegular.ttf"/>
+    <ROW File_="NotoSerifBengaliVariableFont_wdthwght.ttf"/>
     <ROW File_="NotoSerifBold.ttf"/>
     <ROW File_="NotoSerifBoldItalic.ttf"/>
     <ROW File_="NotoSerifItalic.ttf"/>
+    <ROW File_="NotoSerifItalicVariableFont_wdthwght.ttf"/>
     <ROW File_="NotoSerifRegular.ttf"/>
+    <ROW File_="NotoSerifVariableFont_wdthwght.ttf"/>
+    <ROW File_="NunitoBlack.ttf"/>
+    <ROW File_="NunitoBlackItalic.ttf"/>
+    <ROW File_="NunitoBold.ttf"/>
+    <ROW File_="NunitoBoldItalic.ttf"/>
+    <ROW File_="NunitoExtraBold.ttf"/>
+    <ROW File_="NunitoExtraBoldItalic.ttf"/>
+    <ROW File_="NunitoExtraLight.ttf"/>
+    <ROW File_="NunitoExtraLightItalic.ttf"/>
+    <ROW File_="NunitoItalic.ttf"/>
+    <ROW File_="NunitoItalicVariableFont_wght.ttf"/>
+    <ROW File_="NunitoLight.ttf"/>
+    <ROW File_="NunitoLightItalic.ttf"/>
+    <ROW File_="NunitoMedium.ttf"/>
+    <ROW File_="NunitoMediumItalic.ttf"/>
+    <ROW File_="NunitoRegular.ttf"/>
+    <ROW File_="NunitoSansItalicVariableFont_YTLCopszwdthwght.ttf"/>
     <ROW File_="NunitoSansVariableFont_YTLCopszwdthwght.ttf"/>
-    <ROW File_="OpenSymbol.ttf"/>
-    <ROW File_="BokrorekhaBold.ttf"/>
-    <ROW File_="BokrorekhaRegular.ttf"/>
+    <ROW File_="NunitoSemiBold.ttf"/>
+    <ROW File_="NunitoSemiBoldItalic.ttf"/>
+    <ROW File_="NunitoVariableFont_wght.ttf"/>
+    <ROW File_="OpenMonoNerdBold.ttf"/>
+    <ROW File_="OpenMonoNerdBoldItalic.ttf"/>
+    <ROW File_="OpenMonoNerdItalic.ttf"/>
+    <ROW File_="OpenMonoNerdRegular.ttf"/>
+    <ROW File_="opensymbol.ttf"/>
+    <ROW File_="PurnoBold.ttf"/>
+    <ROW File_="PurnoBoldItalic.ttf"/>
+    <ROW File_="PurnoItalic.ttf"/>
+    <ROW File_="PurnoRegular.ttf"/>
   </COMPONENT>
   <COMPONENT cid="caphyon.advinst.msicomp.MsiIconsComponent">
     <ROW Name="icons.exe" SourcePath="icons\icons.ico" Index="0"/>
